@@ -30,7 +30,7 @@ timezone:              Europe/Paris
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           >
-  DevOps • Full Stack Developer • Web App Architect
+  Tech Lead • Full Stack Developer • DevOps • Web App Architect
 
   Python 🐍 Django • PostgreSQL 🐘 JavaScript • Node.js • Azure Cloud ☁️ NLP (Natural Language Processing) • ETL Developer (Extract, Transform, Load)
 
@@ -38,8 +38,9 @@ description:           >
 
 # A shorter description for the sidebar.
 tagline:               >
-  DevOps<br>
+  Tech Lead<br>
   Full Stack Developer<br>
+  DevOps<br>
   Web App Architect
 
 # A list of keywords for your blog
