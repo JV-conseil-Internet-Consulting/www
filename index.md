@@ -39,7 +39,7 @@ selected_posts:
      h3 post cards. PageSpeed Insights (report of 2026-11-15) flagged
      the previous h1 -> h3 skip as a heading-order accessibility failure.
      The .sr-only utility class is defined in the deepdive theme CSS. -->
-## Latest Posts
+## Projects
 {: .sr-only}
 
 <!--posts-->
