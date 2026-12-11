@@ -54,8 +54,8 @@ https://www.data.gouv.fr/fr/datasets/base-officielle-des-codes-postaux/#resource
 import logging
 import sys
 
-__author__ = "JV conseil – Internet Consulting"
-__copyright__ = "Copyright (c) 2021, JV conseil – Internet Consulting, All rights reserved."
+__author__ = "Julien Vieillefont"
+__copyright__ = "Copyright (c) 2026, Julien Vieillefont. All rights reserved."
 __credits__ = ["JV-conseil"]
 __license__ = "BSD 3-Clause License"
 __version__ = "1.0.0"
