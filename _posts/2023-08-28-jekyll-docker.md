@@ -12,7 +12,7 @@ description: >
 excerpt: >
   jvconseil/jekyll-docker is an Alpine-based Docker image that ships Jekyll 4.3.3 with bundler, pre-installed gems and deployment tools (lftp, openssh) ready for CI pipelines. This guide covers the builder, standard and minimal variants, Docker usage on Linux, Windows and rootless Podman, Gemfile dependency resolution, bundle caching with a /usr/local/bundle volume, and the JEKYLL_UID, JEKYLL_GID and FORCE_POLLING environment variables.
 hide_last_modified: true
-category: [projects]
+category: [packages]
 keywords: [Jekyll, Docker, Docker image, Jekyll Docker, static site generator, CI/CD, GitHub Pages, Alpine Linux, Ruby, Bundler, Gemfile, container, Podman, rootless containers, jekyll build, jekyll serve, deployment automation]
 tags: [docker, jekyll, ruby]
 author: "Julien Vieillefont"

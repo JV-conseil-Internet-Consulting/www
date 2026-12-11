@@ -18,11 +18,11 @@
   @extend .faded;
   margin-top: 1.5rem;
   margin-bottom: 3rem;
-  text-align: right;
+  // text-align: right;
 
   &::after {
     content: " \2192";
-    font-family: 'icomoon'!important;
+    font-family: 'icomoon' !important;
     speak: none;
     font-style: normal;
     font-weight: normal;
@@ -34,4 +34,5 @@
     -moz-osx-font-smoothing: grayscale;
   }
 }
+
 // >>>

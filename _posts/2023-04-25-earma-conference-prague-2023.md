@@ -12,7 +12,7 @@ description: >
 excerpt: >
   Presented as a poster at EARMA Conference Prague 2023, this abstract describes the suite of custom web applications developed in-house at the University of Southern Denmark (SDU) to help researchers and research managers find the right EU funding calls, get an overview of EU-funded research, and find partners to complement a consortium — and how the tools expanded beyond pre-award support while their impact on SDU's EU funding performance is monitored.
 hide_last_modified: true
-category: [projects, europe, science, denmark, earma]
+category: [conferences, europe, science, denmark, earma]
 keywords: [Data-Driven Research Support, EU Funding, Horizon Europe, Research Management, EARMA, Prague 2023, SDU, University of Southern Denmark, AI Tools, Web Applications, Consortium Building]
 tags: [python, django]
 author: "Julien Vieillefont"
