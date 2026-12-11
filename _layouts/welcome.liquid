@@ -14,40 +14,39 @@ layout: about
 {% assign nodes = site.html_pages | concat: site.documents %}
 
 {% if content contains "<!--projects-->" %}
-  {% capture projects_x %}
+  {% capture projects_p %}
     {% if page.selected_projects %}
       <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
-        {% for project_path in page.selected_projects %}
+        {% for post_path in page.selected_projects %}
           {% if major >= 4 and minor >= 1 %}
-            {% assign project = site.documents | find_exp: "project", "project_path == project.path or project_path == project.url" %}
+            {% assign post = site.posts | find_exp: "post", "post_path == post.path or post_path == post.url" %}
           {% else %}
-            {% assign project = site.documents | where_exp: "project", "project_path == project.path" | first %}
-            {% unless project %}
-              {% assign project = site.documents | where_exp: "project", "project_path == project.url" | first %}{% endunless %}
+            {% assign post = site.posts | where_exp: "post", "post_path == post.path" | first %}
+            {% unless post %}
+              {% assign post = site.posts | where_exp: "post", "post_path == post.url" | first %}{% endunless %}
           {% endif %}
-
-          {% assign featured = page.featured | default: project.featured | default: page.big_project | default: project.big_project %}
-          <div class="column {% if featured %}column-1{% else %}column-1-2{% endif %}">
-            {% if project %}
-              {% include_cached components/project-card.liquid project=project featured=featured %}
+          <div class="column column-1-2">
+            {% if post %}
+              {% include_cached components/post-card.liquid post=post %}
             {% else %}
-              Project with path
-              <code>{{ project_path }}</code>
+              Post with path
+              <code>{{ post_path }}</code>
               not found.
             {% endif %}
           </div>
         {% endfor %}
       </div>
-    {% elsif site.projects.size > 1 %}
-      <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
-        {% assign ordered_projects = site.projects | sort: "date" | reverse %}
-        {% for project in ordered_projects limit: 2 %}
-          {% assign featured = page.featured | default: project.featured | default: page.big_project | default: project.big_project %}
-          <div class="column {% if featured %}column-1{% else %}column-1-2{% endif %}">
-            {% include_cached components/project-card.liquid project=project featured=featured %}
-          </div>
-        {% endfor %}
-      </div>
+    {% else %}
+      {% assign project_posts = site.posts | where_exp: "post", "post.categories contains 'projects'" %}
+      {% if project_posts.size > 0 %}
+        <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+          {% for post in project_posts limit: 4 %}
+            <div class="column column-1-2">
+              {% include_cached components/post-card.liquid post=post %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
     {% endif %}
 
     {% assign projects_page = page.projects_page | default: page.more_projects %}
@@ -75,11 +74,75 @@ layout: about
       {% endif %}
     {% endif %}
   {% endcapture %}
-  {% assign content = content | replace: "<!--projects-->", projects_x %}
+  {% assign content = content | replace: "<!--projects-->", projects_p %}
+{% endif %}
+
+{% if content contains "<!--conferences-->" %}
+  {% capture conferences_x %}
+    {% if page.selected_conferences %}
+      <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+        {% for post_path in page.selected_conferences %}
+          {% if major >= 4 and minor >= 1 %}
+            {% assign post = site.posts | find_exp: "post", "post_path == post.path or post_path == post.url" %}
+          {% else %}
+            {% assign post = site.posts | where_exp: "post", "post_path == post.path" | first %}
+            {% unless post %}
+              {% assign post = site.posts | where_exp: "post", "post_path == post.url" | first %}{% endunless %}
+          {% endif %}
+          <div class="column column-1-2">
+            {% if post %}
+              {% include_cached components/post-card.liquid post=post %}
+            {% else %}
+              Post with path
+              <code>{{ post_path }}</code>
+              not found.
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      {% assign conference_posts = site.posts | where_exp: "post", "post.categories contains 'conferences'" %}
+      {% if conference_posts.size > 0 %}
+        <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+          {% for post in conference_posts limit: 4 %}
+            <div class="column column-1-2">
+              {% include_cached components/post-card.liquid post=post %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+
+    {% assign conferences_page = page.conferences_page | default: page.more_conferences %}
+    {% if conferences_page %}
+      {% if major >= 4 and minor >= 1 %}
+        {% assign more_conferences = nodes | find_exp: "page", "conferences_page == page.path or conferences_page == page.url" %}
+      {% else %}
+        {% assign more_conferences = nodes | where_exp: "page", "conferences_page == page.path" | first %}
+        {% unless more_conferences %}
+          {% assign more_conferences = nodes | where_exp: "page", "conferences_page == page.url" | first %}{% endunless %}
+      {% endif %}
+
+      {% if more_conferences %}
+        {% capture conferences_title %}
+          <a class="heading flip-title" href="{{ more_conferences.url | relative_url }}">{{ more_conferences.title }}</a>
+        {% endcapture %}
+        {% assign text = strings.welcome.more_conferences | default: "See <!--conferences_title--> for more" %}
+        <p class="read-more mt1">
+          {{ text | replace: "<!--conferences_title-->", conferences_title }}
+        </p>
+      {% else %}
+        Page with path
+        <code>{{ conferences_page }}</code>
+        not found.
+      {% endif %}
+    {% endif %}
+  {% endcapture %}
+  {% assign content = content | replace: "<!--conferences-->", conferences_x %}
 {% endif %}
 
 {% if content contains "<!--posts-->" %}
-  {% capture posts_x %}
+  {% capture posts_p %}
     {% if page.selected_posts %}
       <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
         {% for post_path in page.selected_posts %}
@@ -135,11 +198,202 @@ layout: about
       {% endif %}
     {% endif %}
   {% endcapture %}
-  {% assign content = content | replace: "<!--posts-->", posts_x %}
+  {% assign content = content | replace: "<!--posts-->", posts_p %}
+{% endif %}
+
+{% if content contains "<!--packages-->" %}
+  {% capture packages_p %}
+    {% if page.selected_packages %}
+      <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+        {% for post_path in page.selected_packages %}
+          {% if major >= 4 and minor >= 1 %}
+            {% assign post = site.posts | find_exp: "post", "post_path == post.path or post_path == post.url" %}
+          {% else %}
+            {% assign post = site.posts | where_exp: "post", "post_path == post.path" | first %}
+            {% unless post %}
+              {% assign post = site.posts | where_exp: "post", "post_path == post.url" | first %}{% endunless %}
+          {% endif %}
+          <div class="column column-1-2">
+            {% if post %}
+              {% include_cached components/post-card.liquid post=post %}
+            {% else %}
+              Post with path
+              <code>{{ post_path }}</code>
+              not found.
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      {% assign package_posts = site.posts | where_exp: "post", "post.categories contains 'packages'" %}
+      {% if package_posts.size > 0 %}
+        <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+          {% for post in package_posts limit: 4 %}
+            <div class="column column-1-2">
+              {% include_cached components/post-card.liquid post=post %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+
+    {% assign packages_page = page.packages_page | default: page.more_packages %}
+    {% if packages_page %}
+      {% if major >= 4 and minor >= 1 %}
+        {% assign more_packages = nodes | find_exp: "page", "packages_page == page.path or packages_page == page.url" %}
+      {% else %}
+        {% assign more_packages = nodes | where_exp: "page", "packages_page == page.path" | first %}
+        {% unless more_packages %}
+          {% assign more_packages = nodes | where_exp: "page", "packages_page == page.url" | first %}{% endunless %}
+      {% endif %}
+      {% if more_packages %}
+        {% capture packages_title %}
+          <a class="heading flip-title" href="{{ more_packages.url | relative_url }}">{{ more_packages.title }}</a>
+        {% endcapture %}
+        {% assign text = strings.welcome.more_packages | default: "See <!--packages_title--> for more" %}
+        <p class="read-more mt1">
+          {{ text | replace: "<!--packages_title-->", packages_title }}
+        </p>
+      {% else %}
+        Page with path
+        <code>{{ packages_page }}</code>
+        not found.
+      {% endif %}
+    {% endif %}
+  {% endcapture %}
+  {% assign content = content | replace: "<!--packages-->", packages_p %}
+{% endif %}
+
+{% if content contains "<!--cheatsheet-->" %}
+  {% capture cheatsheet_c %}
+    {% if page.selected_cheatsheet %}
+      <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+        {% for post_path in page.selected_cheatsheet %}
+          {% if major >= 4 and minor >= 1 %}
+            {% assign post = site.posts | find_exp: "post", "post_path == post.path or post_path == post.url" %}
+          {% else %}
+            {% assign post = site.posts | where_exp: "post", "post_path == post.path" | first %}
+            {% unless post %}
+              {% assign post = site.posts | where_exp: "post", "post_path == post.url" | first %}{% endunless %}
+          {% endif %}
+          <div class="column column-1-2">
+            {% if post %}
+              {% include_cached components/post-card.liquid post=post %}
+            {% else %}
+              Post with path
+              <code>{{ post_path }}</code>
+              not found.
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      {% assign cheatsheet_posts = site.posts | where_exp: "post", "post.categories contains 'cheatsheet'" %}
+      {% if cheatsheet_posts.size > 0 %}
+        <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+          {% for post in cheatsheet_posts limit: 4 %}
+            <div class="column column-1-2">
+              {% include_cached components/post-card.liquid post=post %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+
+    {% assign cheatsheet_page = page.cheatsheet_page | default: page.more_cheatsheet %}
+    {% if cheatsheet_page %}
+      {% if major >= 4 and minor >= 1 %}
+        {% assign more_cheatsheet = nodes | find_exp: "page", "cheatsheet_page == page.path or cheatsheet_page == page.url" %}
+      {% else %}
+        {% assign more_cheatsheet = nodes | where_exp: "page", "cheatsheet_page == page.path" | first %}
+        {% unless more_cheatsheet %}
+          {% assign more_cheatsheet = nodes | where_exp: "page", "cheatsheet_page == page.url" | first %}{% endunless %}
+      {% endif %}
+
+      {% if more_cheatsheet %}
+        {% capture cheatsheet_title %}
+          <a class="heading flip-title" href="{{ more_cheatsheet.url | relative_url }}">{{ more_cheatsheet.title }}</a>
+        {% endcapture %}
+        {% assign text = strings.welcome.more_cheatsheets | default: "See <!--cheatsheet_title--> for more" %}
+        <p class="read-more mt1">
+          {{ text | replace: "<!--cheatsheet_title-->", cheatsheet_title }}
+        </p>
+      {% else %}
+        Page with path
+        <code>{{ cheatsheet_page }}</code>
+        not found.
+      {% endif %}
+    {% endif %}
+  {% endcapture %}
+  {% assign content = content | replace: "<!--cheatsheet-->", cheatsheet_c %}
+{% endif %}
+
+{% if content contains "<!--science-->" %}
+  {% capture science_s %}
+    {% if page.selected_science %}
+      <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+        {% for post_path in page.selected_science %}
+          {% if major >= 4 and minor >= 1 %}
+            {% assign post = site.posts | find_exp: "post", "post_path == post.path or post_path == post.url" %}
+          {% else %}
+            {% assign post = site.posts | where_exp: "post", "post_path == post.path" | first %}
+            {% unless post %}
+              {% assign post = site.posts | where_exp: "post", "post_path == post.url" | first %}{% endunless %}
+          {% endif %}
+          <div class="column column-1-2">
+            {% if post %}
+              {% include_cached components/post-card.liquid post=post %}
+            {% else %}
+              Post with path
+              <code>{{ post_path }}</code>
+              not found.
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      {% assign science_posts = site.posts | where_exp: "post", "post.categories contains 'science'" %}
+      {% if science_posts.size > 0 %}
+        <div class="columns mt2 {% unless no_third_column %}columns-break{% endunless %}">
+          {% for post in science_posts limit: 4 %}
+            <div class="column column-1-2">
+              {% include_cached components/post-card.liquid post=post %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+
+    {% assign science_page = page.science_page | default: page.more_science %}
+    {% if science_page %}
+      {% if major >= 4 and minor >= 1 %}
+        {% assign more_science = nodes | find_exp: "page", "science_page == page.path or science_page == page.url" %}
+      {% else %}
+        {% assign more_science = nodes | where_exp: "page", "science_page == page.path" | first %}
+        {% unless more_science %}
+          {% assign more_science = nodes | where_exp: "page", "science_page == page.url" | first %}{% endunless %}
+      {% endif %}
+
+      {% if more_science %}
+        {% capture science_title %}
+          <a class="heading flip-title" href="{{ more_science.url | relative_url }}">{{ more_science.title }}</a>
+        {% endcapture %}
+        {% assign text = strings.welcome.more_science | default: "See <!--science_title--> for more" %}
+        <p class="read-more mt1">
+          {{ text | replace: "<!--science_title-->", science_title }}
+        </p>
+      {% else %}
+        Page with path
+        <code>{{ science_page }}</code>
+        not found.
+      {% endif %}
+    {% endif %}
+  {% endcapture %}
+  {% assign content = content | replace: "<!--science-->", science_s %}
 {% endif %}
 
 {% if content contains "<!--posts_list-->" %}
-  {% capture posts_x %}
+  {% capture posts_p %}
     {% if page.selected_posts %}
       <ul class="related-posts mt2">
         {% for post_path in page.selected_posts %}
@@ -191,7 +445,7 @@ layout: about
       {% endif %}
     {% endif %}
   {% endcapture %}
-  {% assign content = content | replace: "<!--posts_list-->", posts_x %}
+  {% assign content = content | replace: "<!--posts_list-->", posts_p %}
 {% endif %}
 
 {{ content }}

@@ -1,25 +1,31 @@
 ---
 layout: welcome
 # title: JV conseil – Internet Consulting 👨‍💻
-title: Hi there 👋
+title: Hi There 👋
 cover: true
-selected_projects:
-  - _projects/funding-apps-danish-universities.md
-  - _projects/ageguess.md
-  - _posts/2023-02-17-githubbing-on-ucloud.md
+selected_cheatsheet:
+  - _posts/2023-03-12-bash.md
+  - _posts/2022-03-06-git.md
 selected_conferences:
-  - _conferences/2025-05-08-ai-and-open-data-for-advancing-research-management.md
-  - _conferences/2024-04-25-five-years-pioneering-ai-research-management.md
-  - _conferences/2023-04-25-custom-made-tools-for-data-driven-research-support.md
+  - _posts/2025-05-08-inorms-congress-madrid-2025.md
+  - _posts/2024-04-25-earma-conference-odense-2024.md
+  - _posts/2023-04-25-earma-conference-prague-2023.md
 selected_packages:
   - _posts/2022-07-18-django-azure-active-directory-signin.md
   - _posts/2019-11-17-dkim-php-mail-signature.png.md
   - _posts/2023-08-28-jekyll-docker.md
 selected_posts:
-  - _posts/2019-10-31-nature-scientific-data-ageguess-database.md
-  - _posts/2023-03-12-bash.md
+  - _posts/2022-03-08-pgbouncer-and-postgresql-azure-flexible-server.md
+  - _posts/2023-05-24-security-policy.md
   - _posts/2023-02-28-jekyll-theme-read-the-docs.md
-  - _posts/2022-03-06-git.md
+selected_projects:
+  - _posts/2026-10-27-funding-apps-danish-universities-7-years-collaboration.md
+  - _posts/2024-06-18-building-ageguess-drupal-citizen-science.md
+  - _posts/2023-02-17-githubbing-on-ucloud.md
+selected_science:
+  - _posts/2019-10-31-nature-scientific-data-ageguess-database.md
+  - _posts/2023-04-25-earma-conference-prague-2023.md
+  - _posts/2025-05-08-inorms-congress-madrid-2025.md
 ---
 
 {% include_cached my-banner-wordcloud.liquid %}
@@ -31,10 +37,10 @@ selected_posts:
 {:.lead}
 -->
 
-Welcome! My name is Julien Vieillefont, I am a Senior Full Stack Developer and Tech Lead specialized in Python, Django, PostgreSQL, Azure Cloud, ETL, NLP... based in the Greater Paris Metropolitan Region 🇫🇷
+Welcome! My name is Julien Vieillefont. I am a Senior Full Stack Developer and Tech Lead specialized in Python, Django, PostgreSQL, Azure Cloud, ETL, NLP... based in the Greater Paris Metropolitan Region 🇫🇷
 {:.lead}
 
-👨‍💻 **With over two decades of experience in the tech industry**, my expertise spans Python (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
+👨‍💻 **With over two decades of experience in the tech industry**, my expertise spans Python (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL (Extract, Transform, Load) processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
 
 <details>
 <summary>Read more...</summary>
@@ -46,7 +52,7 @@ Welcome! My name is Julien Vieillefont, I am a Senior Full Stack Developer and T
 
 🌍 My professional journey includes significant **international experiences**. I worked as a consultant in the San Francisco Bay Area (2002-2003), immersing myself in the exciting academic life of the Berkeley campus while gaining insights into North American business dynamics. As a freelance web developer in Istanbul (2011-2013), I experienced the unique blend of Eastern and Western cultures. Recently, my compass has shifted to Northern Europe, where I've joined a Danish team in a hybrid collaboration on cutting-edge projects, while fostering strong cross-cultural relationships. These periods abroad have deepened my adaptability and global perspective, enhancing my ability to thrive in multicultural environments.
 
-🎯 Currently, as **Chief Technology Officer (CTO)**, I lead a skilled team of data scientists, web developers, and software engineers to create cutting-edge solutions and digital tools that support researchers, advisors, and research managers in securing funding and fostering academic collaboration.
+🎯 Currently, as **Teach Lead**, I manage a skilled team of data scientists, web developers, and software engineers to create cutting-edge solutions and digital tools that support researchers, advisors, and research managers in securing funding and fostering academic collaboration.
 
 🚴 When I'm not busy crafting digital solutions, you can find me lacing up my hiking boots to explore scenic trails or **enjoying the great outdoors** through sightseeing adventures. I also love to grab my bike and spend all day long exploring the vibrant streets of European capitals. To unwind, I indulge in my passion for live acoustic music concerts, with a particular fondness for jazz and classical music.
 
@@ -55,28 +61,42 @@ Welcome! My name is Julien Vieillefont, I am a Senior Full Stack Developer and T
 </div>
 </details>
 
-## Projects
+## Projects 🧰
 
 <!--projects-->
 
 See [Projects](/projects/) for more
 {:.read-more}
 
-## Packages
+## Packages 📦
 
 <!--packages-->
 
 See [Packages](/packages/) for more
 {:.read-more}
 
-## Conferences
+## Science 🔬
+
+<!--science-->
+
+See [Science](/science/) for more
+{:.read-more}
+
+## Conferences 🎤
 
 <!--conferences-->
 
 See [Conferences](/conferences/) for more
 {:.read-more}
 
-## Posts
+## Cheatsheets 🗒
+
+<!--cheatsheet-->
+
+See [Cheatsheet](/cheatsheet/) for more
+{:.read-more}
+
+## Blog 📝
 
 <!--posts-->
 

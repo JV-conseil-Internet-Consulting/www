@@ -118,8 +118,12 @@ tinyletter:
     {:.faded}
 
 welcome:
-  more_projects:       See <!--projects_title--> for more
+  more_cheatsheets:    See <!--cheatsheet_title--> for more
+  more_conferences:    See <!--conferences_title--> for more
+  more_packages:       See <!--packages_title--> for more
   more_posts:          See <!--posts_title--> for more
+  more_projects:       See <!--projects_title--> for more
+  more_science:        See <!--science_title--> for more
 
 resume:
   location:            Location

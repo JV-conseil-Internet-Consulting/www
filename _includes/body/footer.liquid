@@ -5,7 +5,7 @@
       {% if site.copyright.size > 0 %}
         {{ site.copyright | markdownify | replace: '<p>', '' | replace: '</p>', '' }}
       {% else %}
-        &copy; 2009-{{ site.time | date: '%Y' | default: "2022" }}&nbsp;Julien Vieillefont, All rights reserved
+        &copy; 2009-{{ site.time | date: '%Y' | default: "2022" }}&nbsp;Julien Vieillefont. All rights reserved.
       {% endif %}
     </small>
   </p>
