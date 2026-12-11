@@ -1,26 +1,44 @@
 ---
 layout: welcome
-title: JV conseil – Internet Consulting 👨‍💻
+# title: JV conseil – Internet Consulting 👨‍💻
+title: Hi there 👋
 cover: true
-selected_posts:
-  - _posts/2026-10-27-funding-apps-danish-universities-7-years-collaboration.md
-  - _posts/2025-05-08-inorms-congress-madrid-2025.md
-  - _posts/2024-06-18-building-ageguess-drupal-citizen-science.md
+selected_projects:
+  - _projects/funding-apps-danish-universities.md
+  - _projects/ageguess.md
+  - _posts/2023-02-17-githubbing-on-ucloud.md
+selected_conferences:
+  - _conferences/2025-05-08-ai-and-open-data-for-advancing-research-management.md
+  - _conferences/2024-04-25-five-years-pioneering-ai-research-management.md
+  - _conferences/2023-04-25-custom-made-tools-for-data-driven-research-support.md
+selected_packages:
+  - _posts/2022-07-18-django-azure-active-directory-signin.md
+  - _posts/2019-11-17-dkim-php-mail-signature.png.md
   - _posts/2023-08-28-jekyll-docker.md
+selected_posts:
+  - _posts/2019-10-31-nature-scientific-data-ageguess-database.md
   - _posts/2023-03-12-bash.md
   - _posts/2023-02-28-jekyll-theme-read-the-docs.md
-  - _posts/2023-02-17-githubbing-on-ucloud.md
-  - _posts/2022-07-18-django-azure-active-directory-signin.md
   - _posts/2022-03-06-git.md
-  - _posts/2019-11-17-dkim-php-mail-signature.png.md
-  - _posts/2019-10-31-nature-scientific-data-ageguess-database.md
 ---
 
+{% include_cached my-banner-wordcloud.liquid %}
+
+<!--
 {% include_cached my-description.liquid %}
 
-📈 **With over two decades of experience** in the tech industry, I am a seasoned Full Stack Developer, Web App Architect, and DevOps Specialist based in the Greater Paris Metropolitan Region.
+> *“Mal nommer un objet, c’est ajouter au malheur de ce monde.”* — Albert Camus, *Sur une philosophie de l’expression*, Poésie 44, no 17, p. 211.
+{:.lead}
+-->
 
-👨‍💻 **My expertise spans Python** (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
+Welcome! My name is Julien Vieillefont, I am a Senior Full Stack Developer and Tech Lead specialized in Python, Django, PostgreSQL, Azure Cloud, ETL, NLP... based in the Greater Paris Metropolitan Region 🇫🇷
+{:.lead}
+
+👨‍💻 **With over two decades of experience in the tech industry**, my expertise spans Python (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
+
+<details>
+<summary>Read more...</summary>
+<div markdown="1">
 
 ⏳ Prior to my current role, **I worked as a Webmaster**, specialized in Apache, MySQL, PHP, and various CMS platforms like Drupal, Joomla!, and WordPress. My skills include front-end development using JavaScript, jQuery, Sass, and CSS, as well as domain and DNS management. I also have extensive experience in digital marketing, including SEO and social media strategies.
 
@@ -34,13 +52,31 @@ selected_posts:
 
 💎 I am dedicated to staying at the forefront of technological advancements and **continuously expanding my skill set** to provide top-tier solutions for my clients. Let's build something extraordinary together!
 
-<!-- Visible section heading (screen-reader only) that restores the
-     sequential h1 -> h2 -> h3 order before the posts grid, which renders
-     h3 post cards. PageSpeed Insights (report of 2026-11-15) flagged
-     the previous h1 -> h3 skip as a heading-order accessibility failure.
-     The .sr-only utility class is defined in the deepdive theme CSS. -->
+</div>
+</details>
+
 ## Projects
-{: .sr-only}
+
+<!--projects-->
+
+See [Projects](/projects/) for more
+{:.read-more}
+
+## Packages
+
+<!--packages-->
+
+See [Packages](/packages/) for more
+{:.read-more}
+
+## Conferences
+
+<!--conferences-->
+
+See [Conferences](/conferences/) for more
+{:.read-more}
+
+## Posts
 
 <!--posts-->
 
