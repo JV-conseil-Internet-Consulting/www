@@ -16,7 +16,6 @@ selected_packages:
   - _posts/2023-08-28-jekyll-docker.md
 selected_posts:
   - _posts/2022-03-08-pgbouncer-and-postgresql-azure-flexible-server.md
-  - _posts/2023-05-24-security-policy.md
   - _posts/2023-02-28-jekyll-theme-read-the-docs.md
 selected_projects:
   - _posts/2026-10-27-funding-apps-danish-universities-7-years-collaboration.md
@@ -105,7 +104,7 @@ See [Blog](/posts/) for more
 
 <!-- info -->
 
-[JV conseil – Internet Consulting](https://www.jv-conseil.dev) primarily focus on delivering software coding expertise for the developments of web apps propelled by popular languages such as Python 🐍 Django, Node.js on cloud platforms such as Microsoft Azure ☁️ involving database architecture delivered by tools such as PostgreSQL 🐘
+[JV conseil](https://www.jv-conseil.dev) primarily focus on delivering software coding expertise for the developments of web apps propelled by popular languages such as Python 🐍 Django, Node.js on cloud platforms such as Microsoft Azure ☁️ involving database architecture delivered by tools such as PostgreSQL 🐘
 
 Our operations fall under the purview of
 
