@@ -16,6 +16,7 @@ selected_packages:
   - _posts/2023-08-28-jekyll-docker.md
 selected_posts:
   - _posts/2022-03-08-pgbouncer-and-postgresql-azure-flexible-server.md
+  - _posts/2023-05-24-security-policy.md
   - _posts/2023-02-28-jekyll-theme-read-the-docs.md
 selected_projects:
   - _posts/2026-10-27-funding-apps-danish-universities-7-years-collaboration.md
@@ -42,7 +43,7 @@ Welcome! My name is Julien Vieillefont. I am a Senior Full Stack Developer and T
 👨‍💻 **With over two decades of experience in the tech industry**, my expertise spans Python (Django), JavaScript (Node.js), PostgreSQL, and Azure Cloud platforms, alongside strengths in Natural Language Processing (NLP), API development, and ETL (Extract, Transform, Load) processes. I have a solid background in version control systems like Git (GitHub) and specialize in designing, developing, and deploying scalable web applications and robust cloud infrastructure. Collaborating with cross-functional teams on user-centric approach, I deliver innovative solutions tailored to strategic and operational objectives with a focus on excellence, performance, and client satisfaction.
 
 <details>
-<summary>Read more...</summary>
+<summary style="margin-bottom:1rem">Read more...</summary>
 <div markdown="1">
 
 ⏳ Prior to my current role, **I worked as a Webmaster**, specialized in Apache, MySQL, PHP, and various CMS platforms like Drupal, Joomla!, and WordPress. My skills include front-end development using JavaScript, jQuery, Sass, and CSS, as well as domain and DNS management. I also have extensive experience in digital marketing, including SEO and social media strategies.
