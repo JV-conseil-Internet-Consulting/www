@@ -273,7 +273,7 @@ only).
   9orl0p42um). `_includes/my-head.liquid` preconnects to `https://img.shields.io` and
   `https://wakatime.com` for the below-the-fold badges. Deferred: 13.8 KiB unused CSS in
   the theme-wide min.css (needs a per-page split) and the CSP `'unsafe-inline'` upgrade
-  path documented in `_includes/my-content-security-policy.liquid`.
+  path documented in `_includes/my-content-security-policy-csp.liquid`.
 - CI versions: keep the GitHub Actions in `.github/workflows/` (`jekyll-gh-pages.yml`,
   `codeql.yml`) at their latest available major versions, verified against the GitHub
   Marketplace or the upstream release notes before each change (reference snapshot:
