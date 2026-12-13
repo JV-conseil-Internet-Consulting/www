@@ -7,7 +7,7 @@ description: >
   WhatsApp contre l’Union européenne.
   La messagerie va obliger ses utilisateurs à partager certaines de leurs données avec Facebook.
   Beaucoup ont donc décidé de fuir WhatsApp.
-# sitemap: false
+sitemap: false
 ---
 
 - &nbsp;

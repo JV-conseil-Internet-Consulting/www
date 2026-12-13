@@ -4,7 +4,7 @@ title: Basics
 description: >
   This chapter covers the basics of content creation with DeepDive.
 hide_description: true
-# sitemap: false
+sitemap: false
 ---
 
 This chapter covers the basics of content creation with DeepDive.
