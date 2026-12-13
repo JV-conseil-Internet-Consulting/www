@@ -5,7 +5,7 @@ description: >
   How you install DeepDive depends on whether you start a new site,
   or change the theme of an existing site.
 hide_description: true
-# sitemap: false
+sitemap: false
 ---
 
 How you install DeepDive depends on whether you [start a new site](#new-sites),

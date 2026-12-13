@@ -6,7 +6,7 @@ image:
 description: >
   Si l'intitulé de votre lieu de résidence et/ou de naissance compte plus de dix-neuf caractères l'Attestation de déplacement dérogatoire numérique ne fonctionnera pas 🚫
 tag: [javascript, python]
-# sitemap: false
+sitemap: false
 ---
 
 - &nbsp;
