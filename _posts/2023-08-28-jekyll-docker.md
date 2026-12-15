@@ -37,7 +37,7 @@ seo:
 [![Docker Stars](https://img.shields.io/docker/stars/jvconseil/jekyll-docker?logo=docker&color=orange)](https://hub.docker.com/r/jvconseil/jekyll-docker)
 [![Deploy](https://github.com/JV-conseil/jekyll-docker/actions/workflows/deploy.yml/badge.svg)](https://github.com/JV-conseil/jekyll-docker/actions/workflows/deploy.yml)
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=JV-conseil.jekyll-docker)
-[![License EUPL 1.2](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](LICENSE)
+[![License EUPL 1.2](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](/LICENSE)
 [![Become a sponsor to JV-conseil](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/JV-conseil "Become a sponsor to JV-conseil")
 [![Follow JV conseil on StackOverflow](https://img.shields.io/stackexchange/stackoverflow/r/2477854)](https://stackoverflow.com/users/2477854/jv-conseil "Follow JV conseil on StackOverflow")
 [![Follow JV conseil on LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/julien-vieillefont/ "Follow JV conseil on LinkedIn")
