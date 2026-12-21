@@ -48,7 +48,7 @@
     "depcheck": "^1.4.7",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "lighthouse": "^13.8.0",
+    "lighthouse": "^13.9.0",
     "null-loader": "^4.0.1",
     "onchange": "^7.1.0",
     "prettier": "^3.10.3",
