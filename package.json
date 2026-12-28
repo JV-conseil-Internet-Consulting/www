@@ -55,7 +55,7 @@
     "tar": "^8.1.12",
     "uglify-js": "^3.19.3",
     "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack-cli": "^8.0.0",
     "webpack-merge": "^6.0.1",
     "yargs": "^18.2.1"
   },
