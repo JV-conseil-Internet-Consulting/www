@@ -2735,7 +2735,7 @@ __metadata:
     kv-storage-polyfill: "npm:^2.0.0"
     lighthouse: "npm:^13.9.1"
     lit: "npm:^3.3.3"
-    minisearch: "npm:^7.2.0"
+    minisearch: "npm:^7.3.0"
     null-loader: "npm:^4.0.1"
     onchange: "npm:^7.1.0"
     prettier: "npm:^3.10.3"
@@ -3942,10 +3942,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minisearch@npm:^7.2.0":
-  version: 7.2.0
-  resolution: "minisearch@npm:7.2.0"
-  checksum: 10c0/64efaf30ead2acb19eb8be49c78352c527812dd2927a0981c9d666339d5d206d132b83038d2bfa756f5161cae5d98f15b07cc7e7b7be6b8278d35d2ecdc2628c
+"minisearch@npm:^7.3.0":
+  version: 7.3.0
+  resolution: "minisearch@npm:7.3.0"
+  checksum: 10c0/a88bcf18b6d2ca98518dff79b3bca58b6a9e1763a4cbde2d49bb548b5a251e92835a16495b32214f7989108f39099f261fbba8bd85a48cad56ea4d4ee1647f37
   languageName: node
   linkType: hard
 
