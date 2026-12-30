@@ -7,8 +7,8 @@
     "port": 4000
   },
   "dependencies": {
-    "@fontsource/noto-sans": "^5.3.1",
-    "@fontsource/roboto-slab": "^5.3.1",
+    "@fontsource/noto-sans": "^6.0.1",
+    "@fontsource/roboto-slab": "^6.0.1",
     "@hydecorp/component": "^1.0.0",
     "@hydecorp/drawer": "^1.0.0",
     "@hydecorp/push-state": "^1.0.0",
@@ -29,7 +29,7 @@
     "intersection-observer": "^0.12.2",
     "kv-storage-polyfill": "^2.0.0",
     "lit": "^3.3.3",
-    "minisearch": "^7.2.0",
+    "minisearch": "^7.3.0",
     "rxjs": "^7.8.2",
     "scroll-into-view-if-needed": "^3.2.1",
     "tippy.js": "^6.3.7",
@@ -52,10 +52,10 @@
     "null-loader": "^4.0.1",
     "onchange": "^7.1.0",
     "prettier": "^3.10.3",
-    "tar": "^8.1.12",
+    "tar": "^8.2.3",
     "uglify-js": "^3.19.3",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack": "^5.114.5",
+    "webpack-cli": "^8.0.0",
     "webpack-merge": "^6.0.1",
     "yargs": "^18.2.1"
   },
