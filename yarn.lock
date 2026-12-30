@@ -1451,17 +1451,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/noto-sans@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/noto-sans@npm:5.3.1"
-  checksum: 10c0/0ee7e87de1a58dae220474c6a8dd2f850a3b2a905eb7d80f34c35282df889bfe9272ec0c090f2747a9e8e7a66fb5dad687a0d4795c4c173291cfed2ce68f481a
+"@fontsource/noto-sans@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/noto-sans@npm:6.0.1"
+  checksum: 10c0/b0bb061bd3fb13a2c563e9bb6b235d680da77b5bb26ea02e4d00b1087a9eaff2770425050a20b5ad7fcfab9f9ec593a65fb90fcf9d7cf8959f5c1abf7e19dd10
   languageName: node
   linkType: hard
 
-"@fontsource/roboto-slab@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/roboto-slab@npm:5.3.1"
-  checksum: 10c0/affe0835356038d4ec21b3bfb2715f064d708b4e1428de268f0c21513fd989c79f0391900fb0ac15114e93ace79a67541028c4d81bee9115b5dc8cbadd532cba
+"@fontsource/roboto-slab@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/roboto-slab@npm:6.0.1"
+  checksum: 10c0/abf62c1ff8da76f20c1c99402456bea7510602643ae798e23a1550c7ab1370a40efa5a75733b43ab7a05ff366ac789fa92abd11be9357bf5f8e896d04f3a442e
   languageName: node
   linkType: hard
 
@@ -2565,10 +2565,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^14.0.3":
-  version: 14.0.3
-  resolution: "commander@npm:14.0.3"
-  checksum: 10c0/755652564bbf56ff2ff083313912b326450d3f8d8c85f4b71416539c9a05c3c67dbd206821ca72635bf6b160e2afdefcb458e86b317827d5cb333b69ce7f1a24
+"commander@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "commander@npm:15.1.0"
+  checksum: 10c0/dd1013291d3e8779c726313616fa23174abc962182d0894ac73017c55d8b1ffe4a72401d91a1173974050536576896dc5279db07d37f929dbad469a16a12c54e
   languageName: node
   linkType: hard
 
@@ -2705,8 +2705,8 @@ __metadata:
     "@babel/core": "npm:^8.1.9"
     "@babel/plugin-transform-class-properties": "npm:^8.1.5"
     "@babel/preset-env": "npm:^8.1.5"
-    "@fontsource/noto-sans": "npm:^5.3.1"
-    "@fontsource/roboto-slab": "npm:^5.3.1"
+    "@fontsource/noto-sans": "npm:^6.0.1"
+    "@fontsource/roboto-slab": "npm:^6.0.1"
     "@hydecorp/component": "npm:^1.0.0"
     "@hydecorp/drawer": "npm:^1.0.0"
     "@hydecorp/push-state": "npm:^1.0.0"
@@ -2735,18 +2735,18 @@ __metadata:
     kv-storage-polyfill: "npm:^2.0.0"
     lighthouse: "npm:^13.9.1"
     lit: "npm:^3.3.3"
-    minisearch: "npm:^7.2.0"
+    minisearch: "npm:^7.3.0"
     null-loader: "npm:^4.0.1"
     onchange: "npm:^7.1.0"
     prettier: "npm:^3.10.3"
     rxjs: "npm:^7.8.2"
     scroll-into-view-if-needed: "npm:^3.2.1"
-    tar: "npm:^8.1.12"
+    tar: "npm:^8.2.3"
     tippy.js: "npm:^6.3.7"
     uglify-js: "npm:^3.19.3"
     web-animations-js: "npm:^2.3.2"
-    webpack: "npm:^5.114.2"
-    webpack-cli: "npm:^7.3.3"
+    webpack: "npm:^5.114.5"
+    webpack-cli: "npm:^8.0.0"
     webpack-merge: "npm:^6.0.1"
     whatwg-fetch: "npm:^3.6.20"
     yargs: "npm:^18.2.1"
@@ -3414,13 +3414,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"interpret@npm:^3.1.1":
-  version: 3.1.1
-  resolution: "interpret@npm:3.1.1"
-  checksum: 10c0/6f3c4d0aa6ec1b43a8862375588a249e3c917739895cbe67fe12f0a76260ea632af51e8e2431b50fbcd0145356dc28ca147be08dbe6a523739fd55c0f91dc2a5
-  languageName: node
-  linkType: hard
-
 "intersection-observer@npm:^0.12.2":
   version: 0.12.2
   resolution: "intersection-observer@npm:0.12.2"
@@ -3889,9 +3882,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimizer-webpack-plugin@npm:^5.16.1":
-  version: 5.16.2
-  resolution: "minimizer-webpack-plugin@npm:5.16.2"
+"minimizer-webpack-plugin@npm:^5.16.3":
+  version: 5.16.3
+  resolution: "minimizer-webpack-plugin@npm:5.16.3"
   dependencies:
     jest-worker: "npm:^27.4.5"
     schema-utils: "npm:^4.8.5"
@@ -3931,7 +3924,7 @@ __metadata:
       optional: true
     uglify-js:
       optional: true
-  checksum: 10c0/bfa90a55ab47a206a86a1f80c606c71d7f7a55b54b3ea2c303a2ea80089a3e828a9000b93ba02c3c1aa37940477d6a4e1df293899b31ac8adcf12bb16021044c
+  checksum: 10c0/96ff3789def475664d3d185ff6c57a482b93e2c403fdf22161306769116aafb532fec4d496926fb3b6aebc1906824b6032765cd715e35404a8a756c80864b217
   languageName: node
   linkType: hard
 
@@ -3942,10 +3935,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minisearch@npm:^7.2.0":
-  version: 7.2.0
-  resolution: "minisearch@npm:7.2.0"
-  checksum: 10c0/64efaf30ead2acb19eb8be49c78352c527812dd2927a0981c9d666339d5d206d132b83038d2bfa756f5161cae5d98f15b07cc7e7b7be6b8278d35d2ecdc2628c
+"minisearch@npm:^7.3.0":
+  version: 7.3.0
+  resolution: "minisearch@npm:7.3.0"
+  checksum: 10c0/a88bcf18b6d2ca98518dff79b3bca58b6a9e1763a4cbde2d49bb548b5a251e92835a16495b32214f7989108f39099f261fbba8bd85a48cad56ea4d4ee1647f37
   languageName: node
   linkType: hard
 
@@ -4280,13 +4273,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rechoir@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "rechoir@npm:1.0.0"
-  checksum: 10c0/ead38482b4017c51785d5826f9b79a56e2fb6021d4adbc2b13c6a8c748d59e5a45845972f2ce6ef412edd0722d8fa1bc17c77ca244525a97f2aebe51729dd947
-  languageName: node
-  linkType: hard
-
 "regenerate-unicode-properties@npm:^10.3.0":
   version: 10.3.0
   resolution: "regenerate-unicode-properties@npm:10.3.0"
@@ -4467,7 +4453,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"schema-utils@npm:^4.8.5, schema-utils@npm:^4.8.7":
+"schema-utils@npm:^4.8.5":
   version: 4.8.7
   resolution: "schema-utils@npm:4.8.7"
   dependencies:
@@ -4483,6 +4469,25 @@ __metadata:
   bin:
     schema-utils: bin/schema-utils.js
   checksum: 10c0/99cc0692636d4266ffa040fd0e3e5000744c8024322c81ed7738122b2b06c0373f776c26e69caaba0234e5dfb0b2439b8ab06c0201a28f759cce4956d461103c
+  languageName: node
+  linkType: hard
+
+"schema-utils@npm:^4.8.8":
+  version: 4.8.8
+  resolution: "schema-utils@npm:4.8.8"
+  dependencies:
+    "@types/json-schema": "npm:^7.0.15"
+    ajv: "npm:^8.20.0"
+    ajv-formats: "npm:^3.0.1"
+    ajv-keywords: "npm:^5.1.0"
+  peerDependencies:
+    webpack: ^5.0.0
+  peerDependenciesMeta:
+    webpack:
+      optional: true
+  bin:
+    schema-utils: bin/schema-utils.js
+  checksum: 10c0/5683b8db97f55bc1437a42a1dff0d99d5b4e4d7befe010ec2ac530aaeb434837b1d2a4c2d94d8d9727c9976da2a9c25b5deea634428683a59dd56f4c1dbfcc44
   languageName: node
   linkType: hard
 
@@ -4693,10 +4698,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^8.1.12":
-  version: 8.1.12
-  resolution: "tar@npm:8.1.12"
-  checksum: 10c0/1468caaa2414da3e98290f83872dc4c45823a0c930a8509938ef5a836e43f2f267488ad319f5dc641615c555b93970fc77ad6dd23710d92238e1df0bf011febf
+"tar@npm:^8.2.3":
+  version: 8.2.3
+  resolution: "tar@npm:8.2.3"
+  checksum: 10c0/a77d440c82e2bca987b5213d13d93cf631f8b907fc96acdc304d8ff0edb195ab37f042c891bd45f7fe9ce82c692c8ee04f2c7bdb9f370d47e70fbe827a3cc2aa
   languageName: node
   linkType: hard
 
@@ -4913,24 +4918,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack-cli@npm:^7.3.3":
-  version: 7.3.3
-  resolution: "webpack-cli@npm:7.3.3"
+"webpack-cli@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "webpack-cli@npm:8.0.0"
   dependencies:
     "@discoveryjs/json-ext": "npm:^1.1.0"
-    commander: "npm:^14.0.3"
+    commander: "npm:^15.1.0"
     envinfo: "npm:^7.21.0"
-    interpret: "npm:^3.1.1"
-    rechoir: "npm:^1.0.0"
     webpack-merge: "npm:^6.0.1"
   peerDependencies:
-    "@bomb.sh/tab": ^0.0.22 || ^0.0.23
+    "@bomb.sh/tab": ~0.0.22
     js-yaml: ^4.0.0 || ^5.0.0
     json5: ^2.2.3
     toml: ^3.0.0 || ^4.0.0 || ^5.0.0
-    webpack: ^5.101.0
+    webpack: ^5.112.0
     webpack-bundle-analyzer: ^4.0.0 || ^5.0.0
-    webpack-dev-server: ^5.0.0 || ^6.0.0
+    webpack-dev-server: ^6.2.0
   peerDependenciesMeta:
     "@bomb.sh/tab":
       optional: true
@@ -4946,7 +4949,7 @@ __metadata:
       optional: true
   bin:
     webpack-cli: bin/cli.js
-  checksum: 10c0/97cc3257ea9232775578df6210e1af524938f71a09deb3ab67e1d46987511faad3ede9ff1456a1088d1509414991dc412883f5021763f3c1f2be2f3d8047e514
+  checksum: 10c0/fe81a56720696a8b13b696a3f9727b57b3f5eb1b7ebf13f72a929b198a745e85d9e8f3f1e1d6abde7c4e879c4fd0e047f32ece2f834920682fd8a3faacdb4ec7
   languageName: node
   linkType: hard
 
@@ -4968,9 +4971,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack@npm:^5.114.2":
-  version: 5.114.2
-  resolution: "webpack@npm:5.114.2"
+"webpack@npm:^5.114.5":
+  version: 5.114.5
+  resolution: "webpack@npm:5.114.5"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -4983,8 +4986,8 @@ __metadata:
     events: "npm:^3.2.0"
     graceful-fs: "npm:^4.2.11"
     mime-db: "npm:^1.54.0"
-    minimizer-webpack-plugin: "npm:^5.16.1"
-    schema-utils: "npm:^4.8.7"
+    minimizer-webpack-plugin: "npm:^5.16.3"
+    schema-utils: "npm:^4.8.8"
     tapable: "npm:^2.3.5"
     watchpack: "npm:^2.6.4"
     webpack-sources: "npm:^3.8.0"
@@ -4993,7 +4996,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10c0/702f458181a78a3bde67e2bb47cfef144b304b97a7bda745cc7427edc35b368f681faf4d7a655d04187569fc87192e41ecd0fce637b8373c96e50a9cf5d303e2
+  checksum: 10c0/ee3452b69044c0b73394a8aa3477ebbcf3db9588480eff0e5c8b23c2ef055bffbc33cca924b20bb403df38f1d98f56231d5ac25f52ff3ed1fca5e818b990334d
   languageName: node
   linkType: hard
 
